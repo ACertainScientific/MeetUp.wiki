@@ -35,3 +35,5 @@ HTML, CSS, React.js, SpringBoot, MySQL, Redis
 * Wrapping up implementation
 * Preparing for End of semester report
 * Implement front-end
+### Other
+* Slides: [MeetUp](https://docs.google.com/presentation/d/1VG0M61LcaGxqUq0btTO12SQ67MEamMlafmBvtZV8qZQ/edit?usp=sharing)
