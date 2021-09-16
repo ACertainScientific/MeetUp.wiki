@@ -3,12 +3,12 @@ A certain scientific way to meet in-person.
 ## Overview
 MeetUp is a meeting planner for students/faculty to schedule courses/meetings/tests, with an indicator of room hygiene to help you study safely.
 ## Members
-* Changdi Chen - back-end
+* Changdi Chen - back-end, database
 * Kaiyao Weng - front-end
 * Kejie He - front-end
 * Sijin Chen - back-end
-* Yichen Li - project manager, front-end
-* Yihang Wang - bakc-end, documentation
+* Yichen Li - project manager, front-end, documentation
+* Yihang Wang - back-end, documentation
 
 All members are taking RCOS for credit
 ## Stack
