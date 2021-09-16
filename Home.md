@@ -1,6 +1,7 @@
 # MeetUp
 A certain scientific way to meet in-person.
 ## Overview
+A project of Rensselaer Center of Open Source (RCOS), Fall 2021.  
 MeetUp is a meeting planner for students/faculty to schedule courses/meetings/tests, with an indicator of room hygiene to help you study safely.
 ## Members
 * Changdi Chen - back-end, database
@@ -23,7 +24,7 @@ HTML, CSS, React.js, SpringBoot, MySQL, Redis
 * Project logistics (names, etc.)
 * Create git repository
 * Set up server for testing & deployment
-* Begin back-end implementatiopn
+* Begin back-end implementation
 ### October 2021
 * Begin front-end implementation
 * Implement back-end
@@ -34,7 +35,7 @@ HTML, CSS, React.js, SpringBoot, MySQL, Redis
 ### December 2021
 * Wrapping up implementation
 * Preparing for End of semester report
-* Implement front-end
+
 ## Links
 * [RCOS project page](https://rcos.io/projects/acertainscientific/meetup/profile)
 * [MeetUp slides](https://docs.google.com/presentation/d/1VG0M61LcaGxqUq0btTO12SQ67MEamMlafmBvtZV8qZQ/edit?usp=sharing)
