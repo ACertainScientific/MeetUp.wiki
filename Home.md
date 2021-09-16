@@ -1,0 +1,37 @@
+# MeetUp
+A certain scientific way to meet in-person.
+## Overview
+MeetUp is a meeting planner for students/faculty to schedule courses/meetings/tests, with an indicator of room hygiene to help you study safely.
+## Members
+* Changdi Chen - back-end
+* Kaiyao Weng - front-end
+* Kejie He - front-end
+* Sijin Chen - back-end
+* Yichen Li - project manager, front-end
+* Yihang Wang - bakc-end, documentation
+
+All members are taking RCOS for credit
+## Stack
+HTML, CSS, React.js, SpringBoot, MySQL, Redis
+## Goals
+* Design user-friendly interface
+* Implement tags indicating real-time occupancy & hygiene status
+* Designate users' role as students/faculty or health service
+* Deploy & test service on VPS in real-time
+## Milestones
+### September 2021
+* Project logistics (names, etc.)
+* Create git repository
+* Set up server for testing & deployment
+* Begin back-end implementatiopn
+### October 2021
+* Begin front-end implementation
+* Implement back-end
+* Implement front-end
+### November 2021
+* Implement back-end
+* Implement front-end
+### December 2021
+* Wrapping up implementation
+* Preparing for End of semester report
+* Implement front-end
