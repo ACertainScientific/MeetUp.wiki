@@ -15,10 +15,10 @@ All members are taking RCOS for credit
 ## Stack
 HTML, CSS, React.js, SpringBoot, MySQL, Redis
 ## Goals
-* Design user-friendly interface
+* Design & implement dynamic user-friendly interface by React.js
 * Implement tags indicating real-time occupancy & hygiene status
 * Designate users' role as students/faculty or health service
-* Deploy & test service on VPS in real-time
+* Initiate home-hosing server and VPS for different services, deploy & test in real-time
 ## Milestones
 ### September 2021
 * Project logistics (names, etc.)
