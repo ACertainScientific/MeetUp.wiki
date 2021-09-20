@@ -26,6 +26,8 @@ HTML, CSS, React.js, SpringBoot, MySQL, Redis
 * Set up environment of the web application (MySQL, Java, Node.js)
 * Begin implementation
 ### October 2021
+* Build up database model
+* Design & organize front-end structure
 * User system (Login required for booking/cleaning, session based)
 ### November 2021
 * Redis for caching on back-end
